@@ -150,7 +150,7 @@ dependencies = [
 
 [[package]]
 name = "meta-signal-orchestrate"
-version = "6.0.0"
+version = "6.1.0"
 dependencies = [
  "datom-codec",
  "ethos-zero 28.0.0",
@@ -316,8 +316,8 @@ dependencies = [
 
 [[package]]
 name = "signal-orchestrate"
-version = "6.0.0"
-source = "git+https://github.com/LiGoldragon/signal-orchestrate?rev=29bd345925a40786a407454e88e8199b93b8d917#29bd345925a40786a407454e88e8199b93b8d917"
+version = "6.1.0"
+source = "git+https://github.com/LiGoldragon/signal-orchestrate?rev=ce6309f4e5405e58a50ede722d5fb48a8f6ced2b#ce6309f4e5405e58a50ede722d5fb48a8f6ced2b"
 dependencies = [
  "datom-codec",
  "ethos-zero 28.0.0",

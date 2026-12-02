@@ -542,7 +542,7 @@ rec {
       };
       "meta-signal-orchestrate" = rec {
         crateName = "meta-signal-orchestrate";
-        version = "6.0.0";
+        version = "6.1.0";
         edition = "2024";
         src = lib.cleanSourceWith { filter = sourceFilter;  src = ./.; };
         libName = "meta_signal_orchestrate";
@@ -1049,13 +1049,13 @@ rec {
       };
       "signal-orchestrate" = rec {
         crateName = "signal-orchestrate";
-        version = "6.0.0";
+        version = "6.1.0";
         edition = "2024";
         workspace_member = null;
         src = pkgs.fetchgit {
           url = "https://github.com/LiGoldragon/signal-orchestrate";
-          rev = "29bd345925a40786a407454e88e8199b93b8d917";
-          sha256 = "000v9wm39kmasbar6hf4m0m513ln28phpndxsghrb942b3kz519w";
+          rev = "ce6309f4e5405e58a50ede722d5fb48a8f6ced2b";
+          sha256 = "0agbia6jsfbgx9rzk44vsw02vm1mdm2an63q2arr8lvygbi9cw82";
         };
         libName = "signal_orchestrate";
         dependencies = [
