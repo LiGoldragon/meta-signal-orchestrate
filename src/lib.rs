@@ -89,9 +89,60 @@ impl Answerable for Input {
         }
     }
 }
+#[rustfmt::skip]
+impl ::signal::Contracted for NodeLimit {
+    const CONTRACT_DIGEST: ::signal::ContractDigest = ::signal::Handshake::composed(
+        ::signal::ContractDigest(-7170262161124084019i64),
+        &[],
+    );
+}
+#[rustfmt::skip]
+impl ::signal::Contracted for DepthLimit {
+    const CONTRACT_DIGEST: ::signal::ContractDigest = ::signal::Handshake::composed(
+        ::signal::ContractDigest(-1980007094570116458i64),
+        &[],
+    );
+}
+#[rustfmt::skip]
+impl ::signal::Contracted for TextBudget {
+    const CONTRACT_DIGEST: ::signal::ContractDigest = ::signal::Handshake::composed(
+        ::signal::ContractDigest(-5291532895349753849i64),
+        &[
+            <NodeLimit as ::signal::Contracted>::CONTRACT_DIGEST,
+            <DepthLimit as ::signal::Contracted>::CONTRACT_DIGEST,
+        ],
+    );
+}
+#[rustfmt::skip]
+impl ::signal::Contracted for Input {
+    const CONTRACT_DIGEST: ::signal::ContractDigest = ::signal::Handshake::composed(
+        ::signal::ContractDigest(4662161367168586321i64),
+        &[
+            <TextBudget as ::signal::Contracted>::CONTRACT_DIGEST,
+            <TextBudget as ::signal::Contracted>::CONTRACT_DIGEST,
+        ],
+    );
+}
+#[rustfmt::skip]
+impl ::signal::Greeting for Input {
+    const GREETING: ::signal::ContractDigest = ::signal::Handshake::composed(
+        <Input as ::signal::Contracted>::CONTRACT_DIGEST,
+        &[<Output as ::signal::Contracted>::CONTRACT_DIGEST],
+    );
+}
+#[rustfmt::skip]
+impl ::signal::Contracted for Output {
+    const CONTRACT_DIGEST: ::signal::ContractDigest = ::signal::Handshake::composed(
+        ::signal::ContractDigest(2355713826066737364i64),
+        &[
+            <TextBudget as ::signal::Contracted>::CONTRACT_DIGEST,
+            <TextBudget as ::signal::Contracted>::CONTRACT_DIGEST,
+            <TextBudget as ::signal::Contracted>::CONTRACT_DIGEST,
+            <TextBudget as ::signal::Contracted>::CONTRACT_DIGEST,
+            <TextBudget as ::signal::Contracted>::CONTRACT_DIGEST,
+            <TextBudget as ::signal::Contracted>::CONTRACT_DIGEST,
+        ],
+    );
+}
 
 const ETHOS: &str = include_str!("../signal.ethos");
-
-impl signal::Contracted for Input {
-    const CONTRACT_SOURCE: &'static str = ETHOS;
-}
