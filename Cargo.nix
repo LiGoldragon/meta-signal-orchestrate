@@ -508,7 +508,7 @@ rec {
       };
       "meta-signal-orchestrate" = rec {
         crateName = "meta-signal-orchestrate";
-        version = "8.1.1";
+        version = "8.1.2";
         edition = "2021";
         src = lib.cleanSourceWith { filter = sourceFilter;  src = ./.; };
         libName = "meta_signal_orchestrate";

@@ -1,6 +1,6 @@
 //! The greeting and the type digests of meta-signal-orchestrate, pinned.
 //!
-//! The values are those at this version, 8.1.1, on Signal 18.0.0 and Ethos Zero
+//! The values are those at this version, 8.1.2, on Signal 18.0.0 and Ethos Zero
 //! 52.0.1. A change to `signal.ethos` moves them, and so does a change of
 //! Signal's digest: move them knowingly, and say so in `UPGRADES.md`. A peer
 //! greeting with another value is refused.
@@ -8,11 +8,11 @@
 use meta_signal_orchestrate::{Input, Output};
 use signal::{ContractDigest, Contracted, Greeting, Handshake};
 
-/// `<Input as Greeting>::GREETING` at 8.1.1.
+/// `<Input as Greeting>::GREETING` at 8.1.2.
 const GREETING: ContractDigest = ContractDigest(-5619618055457354212);
-/// `<Input as Contracted>::CONTRACT_DIGEST` at 8.1.1.
+/// `<Input as Contracted>::CONTRACT_DIGEST` at 8.1.2.
 const INPUT_DIGEST: ContractDigest = ContractDigest(6725408627770178384);
-/// `<Output as Contracted>::CONTRACT_DIGEST` at 8.1.1.
+/// `<Output as Contracted>::CONTRACT_DIGEST` at 8.1.2.
 const OUTPUT_DIGEST: ContractDigest = ContractDigest(-1320692224105195877);
 
 #[test]

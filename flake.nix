@@ -6,7 +6,7 @@
     memberChecks = { check, ... }: { meta-signal-orchestrate = check "meta-signal-orchestrate" [ "datom" ]; };
     extraChecks = { pkgs, toolchain, ... }: {
       fmt = pkgs.runCommand "meta-signal-orchestrate-format" { nativeBuildInputs = [ toolchain ]; } ''
-        rustfmt --edition 2021 --check ${./src}/lib.rs ${./build.rs}
+        rustfmt --edition 2021 --check ${./src}/lib.rs ${./build.rs} ${./tests}/*.rs
         touch $out
       '';
     };
