@@ -1,15 +1,5 @@
 Signal
 []
-[ Configure.TextBudget
-  Seed.TextBudget
-  Read ]
-[ Configured.TextBudget
-  Seeded.TextBudget
-  Current.TextBudget
-  ConfigureRefused.TextBudget
-  Kept.TextBudget
-  SeedRefused.TextBudget
-  Unset ]
-[ NodeLimit.Integer
-  DepthLimit.Integer
-  TextBudget.{ NodeLimit DepthLimit } ]
+[ Read ]
+[ Unset ]
+[]
